@@ -349,6 +349,226 @@ height: 300px;
 </div>
 </section>
 </div>
+
+<!-- Team Section -->
+<div class="widget widget-team">
+<section style="padding: 60px 20px; background-color: #ffffff;">
+<div style="max-width: 1200px; margin: 0 auto;">
+<h2 style="text-align: center; font-size: 2.5em; margin-bottom: 15px; color: #333; font-family: 'Lato', sans-serif;">
+Team
+</h2>
+<hr style="width: 100px; margin: 0 auto 50px; border: 2px solid #007bff; border-radius: 2px;">
+<style>
+.team-grid {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 30px;
+padding: 0;
+}
+.team-member {
+text-align: center;
+}
+.team-member img {
+width: 100%;
+height: 250px;
+object-fit: cover;
+border-radius: 50%;
+box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+margin-bottom: 20px;
+}
+.team-member img:hover {
+transform: translateY(-5px);
+box-shadow: 0 8px 12px rgba(0,0,0,0.2);
+}
+.team-member h3 {
+font-size: 1.3em;
+margin: 10px 0 5px;
+color: #333;
+font-family: 'Lato', sans-serif;
+}
+.team-member p {
+font-size: 1em;
+color: #666;
+margin: 0;
+font-family: 'Lato', sans-serif;
+}
+@media (max-width: 992px) {
+.team-grid {
+grid-template-columns: repeat(2, 1fr);
+gap: 25px;
+}
+}
+@media (max-width: 576px) {
+.team-grid {
+grid-template-columns: 1fr;
+gap: 20px;
+}
+}
+</style>
+<div class="team-grid">
+<div class="team-member">
+<img src="https://img1.wsimg.com/isteam/getty/2211586660/:/rs=w:250,h:250,cg:true,m/cr=w:250,h:250" alt="John Smith" loading="lazy">
+<h3>John Smith</h3>
+<p>Senior Accountant</p>
+</div>
+<div class="team-member">
+<img src="https://img1.wsimg.com/isteam/getty/2235976393/:/cr=t:0%25,l:16.66%25,w:66.68%25,h:100%25/rs=w:250,h:250,cg:true" alt="Sarah Johnson" loading="lazy">
+<h3>Sarah Johnson</h3>
+<p>Financial Advisor</p>
+</div>
+<div class="team-member">
+<img src="https://img1.wsimg.com/isteam/getty/1324177896/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:250,h:250,cg:true" alt="Michael Davis" loading="lazy">
+<h3>Michael Davis</h3>
+<p>Tax Specialist</p>
+</div>
+<div class="team-member">
+<img src="https://img1.wsimg.com/isteam/getty/2193711169/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:250,h:250,cg:true" alt="Emily Wilson" loading="lazy">
+<h3>Emily Wilson</h3>
+<p>Bookkeeping Manager</p>
+</div>
+</div>
+</div>
+</section>
+</div>
+
+<!-- FAQ Section -->
+<div class="widget widget-faq">
+<section style="padding: 60px 20px; background-color: #f8f9fa;">
+<div style="max-width: 900px; margin: 0 auto;">
+<h2 style="text-align: center; font-size: 2.5em; margin-bottom: 15px; color: #333; font-family: 'Lato', sans-serif;">
+FAQ
+</h2>
+<hr style="width: 100px; margin: 0 auto 50px; border: 2px solid #007bff; border-radius: 2px;">
+<style>
+.faq-container {
+width: 100%;
+}
+.faq-item {
+background-color: #ffffff;
+margin-bottom: 15px;
+border-radius: 8px;
+box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+overflow: hidden;
+transition: box-shadow 0.3s ease;
+}
+.faq-item:hover {
+box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+.faq-question {
+width: 100%;
+padding: 20px 25px;
+background-color: #ffffff;
+border: none;
+text-align: left;
+font-size: 1.1em;
+font-weight: 600;
+color: #333;
+cursor: pointer;
+display: flex;
+justify-content: space-between;
+align-items: center;
+font-family: 'Lato', sans-serif;
+transition: background-color 0.3s ease;
+}
+.faq-question:hover {
+background-color: #f8f9fa;
+}
+.faq-question::after {
+content: '+';
+font-size: 1.5em;
+color: #007bff;
+transition: transform 0.3s ease;
+}
+.faq-question.active::after {
+content: '−';
+transform: rotate(180deg);
+}
+.faq-answer {
+max-height: 0;
+overflow: hidden;
+transition: max-height 0.3s ease, padding 0.3s ease;
+padding: 0 25px;
+background-color: #ffffff;
+}
+.faq-answer.active {
+max-height: 500px;
+padding: 0 25px 20px 25px;
+}
+.faq-answer p {
+margin: 0;
+color: #666;
+line-height: 1.6;
+font-family: 'Lato', sans-serif;
+}
+</style>
+<div class="faq-container">
+<div class="faq-item">
+<button class="faq-question">
+What services do you offer?
+</button>
+<div class="faq-answer">
+<p>We offer comprehensive accounting services including bookkeeping, tax preparation and planning, financial advisory, payroll processing, and business consulting. Our team is dedicated to providing customized solutions for businesses of all sizes.</p>
+</div>
+</div>
+<div class="faq-item">
+<button class="faq-question">
+How much do your services cost?
+</button>
+<div class="faq-answer">
+<p>Our pricing varies based on the scope and complexity of services required. We offer flexible pricing plans tailored to your business needs. Contact us for a free consultation and custom quote.</p>
+</div>
+</div>
+<div class="faq-item">
+<button class="faq-question">
+Do you work with small businesses?
+</button>
+<div class="faq-answer">
+<p>Absolutely! We specialize in working with businesses of all sizes, from startups and small businesses to larger corporations. We understand the unique challenges small businesses face and tailor our services accordingly.</p>
+</div>
+</div>
+<div class="faq-item">
+<button class="faq-question">
+What industries do you serve?
+</button>
+<div class="faq-answer">
+<p>We serve clients across various industries including retail, healthcare, technology, real estate, hospitality, and professional services. Our diverse experience allows us to understand industry-specific requirements and provide relevant expertise.</p>
+</div>
+</div>
+<div class="faq-item">
+<button class="faq-question">
+How can I get started?
+</button>
+<div class="faq-answer">
+<p>Getting started is easy! Simply contact us through our website, give us a call, or send us a WhatsApp message. We'll schedule a free consultation to discuss your needs and create a customized plan for your business.</p>
+</div>
+</div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+const faqQuestions = document.querySelectorAll('.faq-question');
+faqQuestions.forEach(question => {
+question.addEventListener('click', function() {
+// Toggle active class on question
+this.classList.toggle('active');
+// Toggle active class on answer
+const answer = this.nextElementSibling;
+answer.classList.toggle('active');
+// Close other open items
+faqQuestions.forEach(otherQuestion => {
+if (otherQuestion !== this && otherQuestion.classList.contains('active')) {
+otherQuestion.classList.remove('active');
+otherQuestion.nextElementSibling.classList.remove('active');
+}
+});
+});
+});
+});
+</script>
+</div>
+</section>
+</div>
+
 <div id="ab21b6b5-8f36-46b0-bb82-597054196606" class="widget widget-contact widget-contact-contact-9">
 <div data-ux="Widget" role="region" id="ab21b6b5-8f36-46b0-bb82-597054196606" class="x-el x-el-div x-el c1-1 c1-2 c1-65 c1-b c1-c c1-d c1-e c1-f c1-g c1-1 c1-2 c1-b c1-c c1-d c1-e c1-f c1-g">
 <div> <section data-ux="Section" class="x-el x-el-section c1-1 c1-2 c1-65 c1-h c1-i c1-b c1-c c1-l c1-m c1-d c1-e c1-f c1-g">
